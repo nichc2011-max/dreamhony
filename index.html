@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamHouse Construction | From Vision to Reality</title>
+    <meta name="description" content="Premium home-building company specializing in modern luxury and sustainable living spaces.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'slow-zoom': 'slow-zoom 30s ease-in-out infinite alternate',
+                        'fade-in-up': 'fade-in-up 1.2s cubic-bezier(0.21, 0.6, 0.35, 1) forwards',
+                    },
+                    keyframes: {
+                        'slow-zoom': {
+                            'from': { transform: 'scale(1)' },
+                            'to': { transform: 'scale(1.15)' },
+                        },
+                        'fade-in-up': {
+                            'from': { opacity: '0', transform: 'translateY(30px)' },
+                            'to': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style type="text/css">
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .delay-300 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.7s; }
+
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        @media (max-width: 768px) {
+            .parallax-bg {
+                background-attachment: scroll;
+            }
+        }
+
+        .journey-step:hover .step-number {
+            color: #d97706; /* amber-600 */
+        }
+    </style>
+</head>
+<body class="bg-white font-sans text-gray-900 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-6 transition-all duration-500 bg-transparent">
+        <div id="logo" class="text-2xl font-serif tracking-tighter text-white transition-colors duration-500">
+            DREAMHOUSE
+        </div>
+        <div id="nav-links" class="hidden md:flex items-center space-x-12 text-sm font-medium tracking-widest uppercase text-white transition-colors duration-500">
+            <a href="#philosophy" class="hover:text-amber-600 transition-colors">Philosophy</a>
+            <a href="#projects" class="hover:text-amber-600 transition-colors">Projects</a>
+            <a href="#journey" class="hover:text-amber-600 transition-colors">The Journey</a>
+            <a href="#contact" class="hover:text-amber-600 transition-colors">Contact</a>
+        </div>
+        <button id="nav-button" class="px-6 py-2 border border-white text-white transition-all duration-500 text-xs tracking-widest uppercase hover:bg-white hover:text-gray-900">
+            Enquire
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img 
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2000" 
+                alt="Dream Home at Sunrise"
+                class="w-full h-full object-cover animate-slow-zoom"
+            />
+            <div class="absolute inset-0 bg-black/30 bg-gradient-to-b from-black/20 via-transparent to-black/40"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl">
+            <h1 class="text-5xl md:text-8xl font-serif text-white mb-8 leading-tight opacity-0 animate-fade-in-up">
+                Where Your <span class="italic font-normal">Dream Home</span> Begins
+            </h1>
+            <p class="text-lg md:text-xl text-white/90 font-light mb-10 max-w-2xl mx-auto opacity-0 animate-fade-in-up delay-300">
+                Crafting immersive living experiences that blend modern luxury with a personal, human touch.
+            </p>
+            <div class="opacity-0 animate-fade-in-up delay-500">
+                <a href="#contact" class="inline-block bg-white text-gray-900 px-10 py-4 text-sm tracking-widest uppercase hover:bg-amber-50 transition-colors">
+                    Start Your Journey
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce opacity-50">
+            <div class="w-px h-12 bg-white"></div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="py-24 md:py-40 px-8 bg-[#FBFBFB]">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative aspect-[4/5] overflow-hidden">
+                <img 
+                    src="https://images.unsplash.com/photo-1513584684374-8bdb7483fe8f?auto=format&fit=crop&q=80&w=1000" 
+                    alt="Cozy Home Interior"
+                    class="w-full h-full object-cover transition-transform duration-1000 hover:scale-105"
+                />
+                <div class="absolute -bottom-8 -right-8 w-64 h-64 bg-amber-50 -z-10 hidden md:block"></div>
+            </div>
+            <div>
+                <h2 class="text-sm tracking-widest uppercase text-amber-700 mb-6 font-semibold">Our Philosophy</h2>
+                <h3 class="text-4xl md:text-5xl font-serif text-gray-900 mb-8 leading-tight">
+                    We don't just build houses. We build legacies.
+                </h3>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    At DreamHouse, we believe a home is more than four walls and a roof. It's a sanctuary, a reflection of your soul, and the backdrop for your life's most precious memories.
+                </p>
+                <p class="text-lg text-gray-600 mb-12 leading-relaxed">
+                    Our approach merges traditional craftsmanship with cutting-edge innovation, ensuring every space we create is as sustainable as it is beautiful, and as functional as it is inspiring.
+                </p>
+                <a href="#" class="group flex items-center space-x-4 text-sm tracking-widest uppercase font-semibold text-gray-900">
+                    <span>Read Our Story</span>
+                    <span class="w-8 h-px bg-gray-900 group-hover:w-12 transition-all duration-300"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Build -->
+    <section class="py-24 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-sm tracking-widest uppercase text-amber-500 mb-6">Expertise</h2>
+                <h3 class="text-4xl md:text-5xl font-serif">What We Build</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Modern Luxury -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[4/3] overflow-hidden mb-8">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600607687940-47a04b129703?auto=format&fit=crop&q=80&w=800" 
+                            alt="Modern Luxury"
+                            class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                        />
+                    </div>
+                    <h4 class="text-2xl font-serif mb-4">Modern Luxury</h4>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        Clean lines, expansive glass, and seamless indoor-outdoor flows for the ultimate contemporary lifestyle.
+                    </p>
+                    <div class="h-px w-0 bg-amber-500 group-hover:w-full transition-all duration-500"></div>
+                </div>
+                <!-- Smart & Sustainable -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[4/3] overflow-hidden mb-8">
+                        <img 
+                            src="https://images.unsplash.com/photo-1558036117-15d82a90b9b1?auto=format&fit=crop&q=80&w=800" 
+                            alt="Smart & Sustainable"
+                            class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                        />
+                    </div>
+                    <h4 class="text-2xl font-serif mb-4">Smart & Sustainable</h4>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        Homes that think for themselves and respect the planet, using renewable energy and smart automation.
+                    </p>
+                    <div class="h-px w-0 bg-amber-500 group-hover:w-full transition-all duration-500"></div>
+                </div>
+                <!-- Family-Centered -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[4/3] overflow-hidden mb-8">
+                        <img 
+                            src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&q=80&w=800" 
+                            alt="Family-Centered"
+                            class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                        />
+                    </div>
+                    <h4 class="text-2xl font-serif mb-4">Family-Centered</h4>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        Spaces designed to grow with you, prioritizing connection, safety, and multi-generational comfort.
+                    </p>
+                    <div class="h-px w-0 bg-amber-500 group-hover:w-full transition-all duration-500"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Journey -->
+    <section id="journey" class="py-24 md:py-40 px-8">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-24">
+                <h2 class="text-sm tracking-widest uppercase text-amber-700 mb-6">Process</h2>
+                <h3 class="text-4xl md:text-5xl font-serif">The Journey</h3>
+            </div>
+
+            <div class="space-y-24">
+                <div class="flex flex-col md:flex-row items-start md:items-center gap-8 md:gap-16 group journey-step">
+                    <span class="text-6xl md:text-8xl font-serif text-gray-100 transition-colors duration-500 step-number">01</span>
+                    <div>
+                        <h4 class="text-3xl font-serif mb-4">Dream</h4>
+                        <p class="text-lg text-gray-600 max-w-xl">We start with a blank canvas and your wildest aspirations. Every great home begins with a conversation about how you want to live.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-start md:items-center gap-8 md:gap-16 group journey-step">
+                    <span class="text-6xl md:text-8xl font-serif text-gray-100 transition-colors duration-500 step-number">02</span>
+                    <div>
+                        <h4 class="text-3xl font-serif mb-4">Design</h4>
+                        <p class="text-lg text-gray-600 max-w-xl">Our architects and interior designers translate your vision into detailed blueprints and immersive 3D visualizations.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-start md:items-center gap-8 md:gap-16 group journey-step">
+                    <span class="text-6xl md:text-8xl font-serif text-gray-100 transition-colors duration-500 step-number">03</span>
+                    <div>
+                        <h4 class="text-3xl font-serif mb-4">Build</h4>
+                        <p class="text-lg text-gray-600 max-w-xl">With meticulous attention to detail, our master craftsmen bring the design to life using the finest materials available.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-start md:items-center gap-8 md:gap-16 group journey-step">
+                    <span class="text-6xl md:text-8xl font-serif text-gray-100 transition-colors duration-500 step-number">04</span>
+                    <div>
+                        <h4 class="text-3xl font-serif mb-4">Deliver</h4>
+                        <p class="text-lg text-gray-600 max-w-xl">The keys are handed over, but our relationship doesn't end there. We ensure your transition into your new home is flawless.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="py-24 px-4 bg-gray-50">
+        <div class="text-center mb-16">
+            <h2 class="text-sm tracking-widest uppercase text-amber-700 mb-6">Portfolio</h2>
+            <h3 class="text-4xl md:text-5xl font-serif">Featured Homes</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 max-w-[1600px] mx-auto">
+            <div class="relative group aspect-[3/4] overflow-hidden bg-gray-200">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800" alt="The Shoreline Villa" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+                    <div>
+                        <p class="text-white text-xs tracking-widest uppercase mb-2">Residence 01</p>
+                        <p class="text-white text-xl font-serif mb-4">The Shoreline Villa</p>
+                        <p class="text-white text-sm font-serif underline decoration-amber-500 underline-offset-8 cursor-pointer">View Story</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative group aspect-[3/4] overflow-hidden bg-gray-200">
+                <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800" alt="Oak Ridge Estate" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+                    <div>
+                        <p class="text-white text-xs tracking-widest uppercase mb-2">Residence 02</p>
+                        <p class="text-white text-xl font-serif mb-4">Oak Ridge Estate</p>
+                        <p class="text-white text-sm font-serif underline decoration-amber-500 underline-offset-8 cursor-pointer">View Story</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative group aspect-[3/4] overflow-hidden bg-gray-200">
+                <img src="https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?auto=format&fit=crop&q=80&w=800" alt="Azure Peak Retreat" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+                    <div>
+                        <p class="text-white text-xs tracking-widest uppercase mb-2">Residence 03</p>
+                        <p class="text-white text-xl font-serif mb-4">Azure Peak Retreat</p>
+                        <p class="text-white text-sm font-serif underline decoration-amber-500 underline-offset-8 cursor-pointer">View Story</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative group aspect-[3/4] overflow-hidden bg-gray-200">
+                <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&q=80&w=800" alt="Forest Haven" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+                    <div>
+                        <p class="text-white text-xs tracking-widest uppercase mb-2">Residence 04</p>
+                        <p class="text-white text-xl font-serif mb-4">Forest Haven</p>
+                        <p class="text-white text-sm font-serif underline decoration-amber-500 underline-offset-8 cursor-pointer">View Story</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 md:py-40 bg-[#1A1A1A] text-white">
+        <div class="max-w-4xl mx-auto px-8 text-center">
+            <div class="mb-12">
+                <svg class="w-12 h-12 mx-auto text-amber-500 opacity-50" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 8.44772 14.017 9V12C14.017 12.5523 13.5693 13 13.017 13H11.017C10.4647 13 10.017 12.5523 10.017 12V9C10.017 7.89543 10.9124 7 12.017 7H17.017C18.6738 7 20.017 8.34315 20.017 10V15C20.017 17.7614 17.7784 20 15.017 20H14.017V21ZM5.017 21V18C5.017 16.8954 5.91243 16 7.017 16H10.017C10.5693 16 11.017 15.5523 11.017 15V9C11.017 8.44772 10.5693 8 10.017 8H6.017C5.46472 8 5.017 8.44772 5.017 9V12C5.017 12.5523 4.56929 13 4.017 13H2.017C1.46472 13 1.017 12.5523 1.017 12V9C1.017 7.89543 1.91243 7 3.017 7H8.017C9.67385 7 11.017 8.34315 11.017 10V15C11.017 17.7614 8.77843 20 6.017 20H5.017V21Z" />
+                </svg>
+            </div>
+            <p class="text-2xl md:text-4xl font-serif mb-12 italic leading-snug">
+                "DreamHouse didn't just build us a home; they created a space where our family can truly thrive. The attention to detail and the emotional connection they maintained throughout the build was extraordinary."
+            </p>
+            <div class="flex items-center justify-center space-x-4">
+                <div class="w-12 h-px bg-amber-500"></div>
+                <p class="text-sm tracking-widest uppercase">The Henderson Family</p>
+                <div class="w-12 h-px bg-amber-500"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-24 md:py-40 bg-white">
+        <div class="max-w-4xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-serif mb-6">Let's Build Something Extraordinary Together</h2>
+                <p class="text-gray-500">Tell us about your vision, and let's start the journey.</p>
+            </div>
+            <form class="grid grid-cols-1 md:grid-cols-2 gap-8" onsubmit="event.preventDefault(); alert('Inquiry sent! (Demo only)');">
+                <div class="space-y-2">
+                    <label class="text-xs tracking-widest uppercase font-semibold text-gray-400">Full Name</label>
+                    <input type="text" required class="w-full border-b border-gray-200 py-3 focus:outline-none focus:border-gray-900 transition-colors bg-transparent" placeholder="John Doe">
+                </div>
+                <div class="space-y-2">
+                    <label class="text-xs tracking-widest uppercase font-semibold text-gray-400">Email Address</label>
+                    <input type="email" required class="w-full border-b border-gray-200 py-3 focus:outline-none focus:border-gray-900 transition-colors bg-transparent" placeholder="john@example.com">
+                </div>
+                <div class="md:col-span-2 space-y-2">
+                    <label class="text-xs tracking-widest uppercase font-semibold text-gray-400">Project Description</label>
+                    <textarea rows="4" required class="w-full border-b border-gray-200 py-3 focus:outline-none focus:border-gray-900 transition-colors resize-none bg-transparent" placeholder="Tell us about your dream home..."></textarea>
+                </div>
+                <div class="md:col-span-2 pt-8 text-center">
+                    <button type="submit" class="bg-gray-900 text-white px-12 py-4 text-sm tracking-widest uppercase hover:bg-amber-700 transition-colors duration-300">
+                        Send Inquiry
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-8 bg-[#FBFBFB] border-t border-gray-100">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-xl font-serif">DREAMHOUSE</div>
+            <div class="flex space-x-8 text-xs tracking-widest uppercase text-gray-400">
+                <a href="#" class="hover:text-gray-900 transition-colors">Instagram</a>
+                <a href="#" class="hover:text-gray-900 transition-colors">Pinterest</a>
+                <a href="#" class="hover:text-gray-900 transition-colors">LinkedIn</a>
+            </div>
+            <p class="text-xs text-gray-400">© 2024 DreamHouse Construction. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const logo = document.getElementById('logo');
+        const navLinks = document.getElementById('nav-links');
+        const navButton = document.getElementById('nav-button');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/90', 'backdrop-blur-md', 'py-4');
+                navbar.classList.remove('bg-transparent', 'py-6');
+                
+                logo.classList.add('text-gray-900');
+                logo.classList.remove('text-white');
+                
+                navLinks.classList.add('text-gray-900');
+                navLinks.classList.remove('text-white');
+                
+                navButton.classList.add('border-gray-900', 'text-gray-900');
+                navButton.classList.remove('border-white', 'text-white');
+            } else {
+                navbar.classList.remove('bg-white/90', 'backdrop-blur-md', 'py-4');
+                navbar.classList.add('bg-transparent', 'py-6');
+                
+                logo.classList.remove('text-gray-900');
+                logo.classList.add('text-white');
+                
+                navLinks.classList.remove('text-gray-900');
+                navLinks.classList.add('text-white');
+                
+                navButton.classList.remove('border-gray-900', 'text-gray-900');
+                navButton.classList.add('border-white', 'text-white');
+            }
+        });
+    </script>
+</body>
+</html>
